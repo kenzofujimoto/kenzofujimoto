@@ -2,7 +2,7 @@
 
 # Kenzo Ferreira Fujimoto
 
-### I build real-world software with AI, engineering and a product mindset.
+### I build endpoint management tools, offline-first apps and AI assistants.
 
 Computer Science @ Mackenzie · Information Security @ RSM Brasil · São Paulo, Brazil
 
@@ -22,14 +22,14 @@ My focus is **AI-powered products, developer tools, operational automation and s
 
 | Product | Problem → solution | Evidence |
 | --- | --- | --- |
+| **[OpenEMS](https://github.com/kenzofujimoto/openems-server)** | Open-source endpoint management for Windows. A Rust agent applies web, application and USB policies. A React console shows which devices confirmed each policy. | [Guide](https://kenzofujimoto.github.io/openems-server/) · [Windows v1.0.0](https://github.com/kenzofujimoto/openems-server/releases/tag/v1.0.0) |
 | 🩺 **[KlinikSys](https://kliniksys.com)** | Medical teams in remote, low-connectivity communities need reliable clinical workflows. Built an **offline-first PWA** with local storage, synchronization queues, multi-organization isolation and automated tests. | [Live product](https://kliniksys.com) · Private source |
 | 🎓 **[Mackenzo](https://www.mackenzo.com/)** | University information is scattered across pages, documents and syllabi. Built an **academic RAG assistant** with HTML/PDF/Excel ingestion, semantic retrieval and FastAPI. | [Live product](https://www.mackenzo.com/) · Private source |
 | 🛡️ **[K-Ops — video demo](https://youtu.be/7g3UDRbYeJY)** | Security signals from multiple tools are difficult to prioritize together. Built an **internal, read-only security operations prototype** with consolidated views, risk prioritization and traceable reporting. | Private project · No corporate data published |
-| 💻 **[OpenEMS Server](https://github.com/kenzofujimoto/openems-server)** | Endpoint policy administration needs accessible, extensible tooling. Building an **open-source endpoint management prototype**, combining a FastAPI service, React console, Postgres/Redis and a Rust Windows agent. | [Code and technical documentation](https://github.com/kenzofujimoto/openems-server) · In development |
 | 🎤 **[Audição Lagoinha](https://audicaolagoinha.com/)** | A multi-step audition process needs consistent applications, evaluations and communication. Built a web workflow for candidates and administrators. | [Live platform](https://audicaolagoinha.com/) · Private source |
 | ♻️ **[EcoCrachá](https://www.ecocracha.com/)** | Circular-economy product presented through a multilingual site and interactive **3D badge/wallet configurator**. Built lead-capture workflows; complementary **MCP-driven prospecting, deduplication, research and approval-gated email outreach** support the commercial operation. | [Website + 3D product](https://www.ecocracha.com/) · Private source + internal automations |
 
-**Project notes:** Public demos are not claims of commercial adoption or quantified user impact. Some repositories are private because they contain proprietary implementation, internal workflows or sensitive context. OpenEMS is an independent experimental project, not affiliated with Fortinet.
+**Project notes:** Public demos are not claims of commercial adoption or quantified user impact. Some repositories are private because they contain proprietary implementation, internal workflows or sensitive context. OpenEMS is an independent project with no affiliation to Fortinet.
 
 ## How I work with AI
 
