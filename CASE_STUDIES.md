@@ -40,17 +40,17 @@ These public summaries describe **problems, engineering decisions and technical 
 
 **Status / evidence.** [Public demonstration video](https://youtu.be/7g3UDRbYeJY) · Private technical work. This case study intentionally excludes company data, integrations' credentials, internal URLs, live metrics and adoption claims. Not described as an officially deployed corporate system.
 
-## 4. OpenEMS Server — Open-source endpoint management
+## 4. OpenEMS — Windows endpoint management
 
-**Problem.** There is value in accessible tools for evaluating endpoint registration, configuration distribution and policy management without committing to proprietary control planes.
+**The problem.** Publishing a policy tells an administrator what the server wants. An offline device can still be running an older version.
 
-**What I built.** An experimental FastAPI management server, React admin interface, PostgreSQL/Redis backends, policy distribution, authentication, audit trails and a Rust Windows agent.
+**What I built.** A React console and FastAPI server track the policy version each device acknowledges. A Rust agent enforces web, application and USB rules. PostgreSQL stores state and audit history. Redis carries notifications.
 
-**Engineering challenges.** Cross-platform compatibility, policy behavior, secure client/server communication and verifiable acceptance across real target environments.
+**How I verified it.** In a single-device pilot I blocked YouTube in Chrome and Firefox, checked an unrelated site, then restored the two original rules. Both browsers regained access after the agent acknowledged the restored policy. I tested category filtering separately in Windows Sandbox. [Read the test record](https://github.com/kenzofujimoto/openems-server/blob/main/validation/console-web-pilot-2026-12-23.json).
 
-**Role.** Independent open-source implementation and documentation with AI-assisted development.
+**Scope.** I maintain this independent open-source project. The Windows MSI is unsigned. The pilot verified the YouTube home page. Video playback needs a separate test.
 
-**Status / evidence.** [Source, tests and technical documentation](https://github.com/kenzofujimoto/openems-server). Experimental prototype, with platform and compatibility limitations openly documented. Not affiliated with Fortinet.
+[Source](https://github.com/kenzofujimoto/openems-server) · [Guide](https://kenzofujimoto.github.io/openems-server/) · [Windows v1.0.0](https://github.com/kenzofujimoto/openems-server/releases/tag/v1.0.0)
 
 ---
 
